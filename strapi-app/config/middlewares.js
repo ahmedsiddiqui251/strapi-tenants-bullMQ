@@ -1,0 +1,20 @@
+'use strict';
+
+/** Global middlewares. Tenant runs globally; skips admin/auth/upload inside tenant.js */
+module.exports = [
+  'strapi::errors',
+  'strapi::security',
+  'strapi::cors',
+  'strapi::poweredBy',
+  'strapi::logger',
+  'strapi::query',
+  'strapi::body',
+  'strapi::session',
+  'strapi::favicon',
+  'strapi::public',
+
+  {
+    name: 'global::tenant',
+    config: {},
+  },
+];

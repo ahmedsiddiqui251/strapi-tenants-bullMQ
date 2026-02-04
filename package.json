@@ -1,0 +1,31 @@
+{
+  "name": "strapi-tenant-bullmq-demo",
+  "version": "1.0.0",
+  "description": "Mini project demonstrating tenant isolation in Strapi v5 and BullMQ queues",
+  "main": "index.js",
+  "scripts": {
+    "start:strapi": "cd strapi-app && npm start",
+    "build:strapi": "cd strapi-app && npm run build",
+    "develop:strapi": "cd strapi-app && npm run develop",
+    "queue:demo": "node queue-demo.js",
+    "setup:strapi": "cd strapi-app && npm install",
+    "install:all": "npm install && npm run setup:strapi",
+    "generate-tokens": "node generate-tokens.js",
+    "demo": "npm run generate-tokens && echo '\\n🚀 Ready to start demo!\\n1. Start Strapi: npm run develop:strapi\\n2. Run queue demo: npm run queue:demo'",
+    "test:setup": "node test-setup.js",
+    "show-client-summary": "node show-client-summary.js"
+  },
+  "keywords": ["strapi", "tenant-isolation", "bullmq", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "@strapi/plugin-users-permissions": "^5.0.0",
+    "bullmq": "^5.8.2",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
